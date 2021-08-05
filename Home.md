@@ -78,3 +78,5 @@ started with ```probootstrap-section```.
 
 In just a few minutes, you can refactor this plugin and reduce a starter site to be ready for you to add your unique messaging! Good luck!
 
+(SCREENSHOTS)[screenshots]
+
