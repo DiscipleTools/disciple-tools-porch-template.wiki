@@ -3,7 +3,7 @@
 
 __Home-1__ (Pray4Movement example dark, large start image, animations)
 
-![screenshot](support/documentation/community/readme-files/template-1-screenshot-1.jpg)
+![screenshot](https://github.com/DiscipleTools/disciple-tools-porch-template/raw/master/support/documentation/community/readme-files/template-1-screenshot-1.jpg)
 ![screenshot](support/documentation/community/readme-files/template-1-screenshot-2.jpg)
 ![screenshot](support/documentation/community/readme-files/template-1-screenshot-3.jpg)
 ![screenshot](support/documentation/community/readme-files/template-1-screenshot-4.jpg)
